@@ -1,0 +1,259 @@
+{
+  "backbone": "resnet18",
+  "rows": [
+    {
+      "category": "bottle",
+      "model": "float32",
+      "megabytes": 14.0,
+      "image_auroc": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "bottle",
+      "model": "int8",
+      "megabytes": 5.8,
+      "image_auroc": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "cable",
+      "model": "float32",
+      "megabytes": 14.2,
+      "image_auroc": 0.9882,
+      "recall": 0.7935,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "cable",
+      "model": "int8",
+      "megabytes": 5.9,
+      "image_auroc": 0.9888,
+      "recall": 0.7609,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "capsule",
+      "model": "float32",
+      "megabytes": 14.2,
+      "image_auroc": 0.9797,
+      "recall": 0.6422,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "capsule",
+      "model": "int8",
+      "megabytes": 5.9,
+      "image_auroc": 0.9797,
+      "recall": 0.6514,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "carpet",
+      "model": "float32",
+      "megabytes": 15.0,
+      "image_auroc": 0.9791,
+      "recall": 0.9663,
+      "false_alarm_rate": 0.25
+    },
+    {
+      "category": "carpet",
+      "model": "int8",
+      "megabytes": 6.7,
+      "image_auroc": 0.9775,
+      "recall": 0.9663,
+      "false_alarm_rate": 0.2857
+    },
+    {
+      "category": "grid",
+      "model": "float32",
+      "megabytes": 14.8,
+      "image_auroc": 0.9616,
+      "recall": 0.7719,
+      "false_alarm_rate": 0.0476
+    },
+    {
+      "category": "grid",
+      "model": "int8",
+      "megabytes": 6.5,
+      "image_auroc": 0.9607,
+      "recall": 0.7719,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "hazelnut",
+      "model": "float32",
+      "megabytes": 16.5,
+      "image_auroc": 1.0,
+      "recall": 0.9857,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "hazelnut",
+      "model": "int8",
+      "megabytes": 8.2,
+      "image_auroc": 1.0,
+      "recall": 0.9857,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "leather",
+      "model": "float32",
+      "megabytes": 14.5,
+      "image_auroc": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0938
+    },
+    {
+      "category": "leather",
+      "model": "int8",
+      "megabytes": 6.2,
+      "image_auroc": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0625
+    },
+    {
+      "category": "metal_nut",
+      "model": "float32",
+      "megabytes": 14.2,
+      "image_auroc": 0.999,
+      "recall": 0.9785,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "metal_nut",
+      "model": "int8",
+      "megabytes": 5.9,
+      "image_auroc": 0.999,
+      "recall": 0.9785,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "pill",
+      "model": "float32",
+      "megabytes": 14.8,
+      "image_auroc": 0.946,
+      "recall": 0.6028,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "pill",
+      "model": "int8",
+      "megabytes": 6.5,
+      "image_auroc": 0.9501,
+      "recall": 0.5603,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "screw",
+      "model": "float32",
+      "megabytes": 15.5,
+      "image_auroc": 0.9309,
+      "recall": 0.5798,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "screw",
+      "model": "int8",
+      "megabytes": 7.2,
+      "image_auroc": 0.9344,
+      "recall": 0.5798,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "tile",
+      "model": "float32",
+      "megabytes": 14.3,
+      "image_auroc": 0.9968,
+      "recall": 0.7619,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "tile",
+      "model": "int8",
+      "megabytes": 6.0,
+      "image_auroc": 0.9935,
+      "recall": 0.7619,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "toothbrush",
+      "model": "float32",
+      "megabytes": 12.0,
+      "image_auroc": 0.9361,
+      "recall": 1.0,
+      "false_alarm_rate": 0.25
+    },
+    {
+      "category": "toothbrush",
+      "model": "int8",
+      "megabytes": 3.7,
+      "image_auroc": 0.9278,
+      "recall": 0.9667,
+      "false_alarm_rate": 0.25
+    },
+    {
+      "category": "transistor",
+      "model": "float32",
+      "megabytes": 14.1,
+      "image_auroc": 0.9833,
+      "recall": 0.95,
+      "false_alarm_rate": 0.1167
+    },
+    {
+      "category": "transistor",
+      "model": "int8",
+      "megabytes": 5.8,
+      "image_auroc": 0.9854,
+      "recall": 0.95,
+      "false_alarm_rate": 0.1
+    },
+    {
+      "category": "wood",
+      "model": "float32",
+      "megabytes": 14.5,
+      "image_auroc": 0.9947,
+      "recall": 0.9833,
+      "false_alarm_rate": 0.0526
+    },
+    {
+      "category": "wood",
+      "model": "int8",
+      "megabytes": 6.3,
+      "image_auroc": 0.993,
+      "recall": 0.9667,
+      "false_alarm_rate": 0.0526
+    },
+    {
+      "category": "zipper",
+      "model": "float32",
+      "megabytes": 14.4,
+      "image_auroc": 0.9645,
+      "recall": 0.9328,
+      "false_alarm_rate": 0.0625
+    },
+    {
+      "category": "zipper",
+      "model": "int8",
+      "megabytes": 6.2,
+      "image_auroc": 0.9677,
+      "recall": 0.9244,
+      "false_alarm_rate": 0.0625
+    }
+  ],
+  "mean": {
+    "float32": {
+      "image_auroc": 0.9773,
+      "recall": 0.8632,
+      "false_alarm_rate": 0.0582,
+      "megabytes": 14.4667
+    },
+    "int8": {
+      "image_auroc": 0.9772,
+      "recall": 0.855,
+      "false_alarm_rate": 0.0542,
+      "megabytes": 6.1867
+    }
+  }
+}

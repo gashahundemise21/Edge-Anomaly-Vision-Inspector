@@ -1,0 +1,56 @@
+{
+  "machine": "macOS-27.2.1-arm64-arm-64bit",
+  "processor": "arm64",
+  "backbone": "resnet18",
+  "runs": 100,
+  "rows": [
+    {
+      "category": "bottle",
+      "model": "float32",
+      "megabytes": 14.0,
+      "p50_ms_1t": 62.6,
+      "p95_ms_1t": 62.7,
+      "p50_ms_4t": 18.4,
+      "p95_ms_4t": 18.7,
+      "image_auroc": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "bottle",
+      "model": "int8",
+      "megabytes": 5.8,
+      "p50_ms_1t": 31.4,
+      "p95_ms_1t": 31.5,
+      "p50_ms_4t": 10.1,
+      "p95_ms_4t": 10.2,
+      "image_auroc": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "hazelnut",
+      "model": "float32",
+      "megabytes": 16.5,
+      "p50_ms_1t": 76.1,
+      "p95_ms_1t": 76.2,
+      "p50_ms_4t": 22.6,
+      "p95_ms_4t": 23.0,
+      "image_auroc": 1.0,
+      "recall": 0.9857,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "category": "hazelnut",
+      "model": "int8",
+      "megabytes": 8.2,
+      "p50_ms_1t": 44.9,
+      "p95_ms_1t": 45.1,
+      "p50_ms_4t": 14.3,
+      "p95_ms_4t": 14.7,
+      "image_auroc": 1.0,
+      "recall": 0.9857,
+      "false_alarm_rate": 0.0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-inspector"
+version = "0.1.0"
+description = "Visual defect detection learned from good parts only, exported to a single ONNX file"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Gashahun Demise" }]
+# Runtime only: enough to run an exported model on a device.
+dependencies = ["numpy", "opencv-python-headless", "onnxruntime"]
+
+[project.optional-dependencies]
+train = ["torch", "torchvision", "scikit-learn", "scipy", "onnx", "onnxscript", "matplotlib", "certifi"]
+demo = ["gradio"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+edge-inspector = "edge_inspector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
